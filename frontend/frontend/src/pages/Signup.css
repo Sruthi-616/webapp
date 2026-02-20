@@ -1,0 +1,28 @@
+.signup-wrapper {
+  height: 100vh;
+  background: linear-gradient(135deg, #f3f9fa, #f4f4f7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup-card {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 15px;
+  background: #ffffff;
+}
+
+.signup-card h3 {
+  font-weight: 600;
+  color: #333;
+}
+
+.signup-btn {
+  transition: 0.3s ease;
+  font-weight: 500;
+}
+
+.signup-btn:hover {
+  transform: scale(1.03);
+}
